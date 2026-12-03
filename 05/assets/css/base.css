@@ -1,18 +1,21 @@
+*, *::before, *::after { box-sizing: border-box; 
+}
 .card{
-	color: red;
+    color: red;
 }
 
 figcaption{
-	color: lightgreen;
+    color: lightgreen;
 }
 body{
     font-family: 'Gill Sans', sans-serif;
     color:rgb(189, 239, 6);
     background-color: blueviolet;
+    margin: 0;
     font-size:18px;
-    line-height:1.6;
+    line-height: 1.6;
 }
-h1,h2,h3,h4{
+header,h1,h2,h3,h4{
     background-color: rgb(115, 216, 166);
     font-size:24px;
     margin:50px;
@@ -21,6 +24,7 @@ a{
     color: black;
     text-decoration: underline;
 }
-p{
-    width:auto;
+.container{
+    width: calc(100% - 2rem); max-width: 68rem;
+    margin-inline: auto; 
 }
