@@ -6,3 +6,6 @@
 .info-cards{
 	background-color: #dcdcdc;
 }
+.container{
+	gap:100px;
+}
