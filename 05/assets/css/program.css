@@ -7,3 +7,8 @@ th{
     background-color: red;
     color: yellow;
 }
+
+td{
+    padding: 2rem;
+    margin: 10px;
+}
